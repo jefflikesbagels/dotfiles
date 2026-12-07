@@ -13,8 +13,10 @@ export PATH="$GOPATH/bin:${PATH}:/usr/local/go/bin"
 
 # ruby rbenv
 export PATH="$HOME/.rbenv/bin:$PATH"
-eval "$(rbenv init -)"
+if command -v rbenv >/dev/null 2>&1; then
+    eval "$(rbenv init -)"
+fi
 export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"
 
-export EDITOR=/usr/bin/vim
+export EDITOR=vim
 
